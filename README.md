@@ -35,14 +35,15 @@
 ```bash
 #!/bin/bash
 TARGET_URL="https://api.example.com/webhook"
-curl -s -w "\nHTTP Status: %{http_code}\n" "$TARGET_URL" >> /home/Shvyrkova/cron_requests.log 2>&1
-echo "[$(date '+%Y-%m-%d %H:%M:%S')] Request sent to $TARGET_URL" >> /home/Shvyrkova/cron_requests.log
+curl -s -w "\nHTTP Status: %{http_code}\n" "$TARGET_URL" >> /home/Shirinkin/cron_requests.log 2>&1
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] Request sent to $TARGET_URL" >> /home/Shirinkin/cron_requests.log
 exit 0
 
 ```
 
 *(Скриншот 1: Содержимое скрипта send_request.sh)*
-<img width="939" height="75" alt="image" src="https://github.com/user-attachments/assets/a5d1acc7-dd34-4373-bd21-7654365058e6" />
+<img width="1373" height="110" alt="image" src="https://github.com/user-attachments/assets/91b53e53-dd3f-40cd-b10f-4cac862333fa" />
+
 
 
 
@@ -68,7 +69,8 @@ exit 0
  └───────────────────────────── Минута (0-59) → каждые 5 минут
 ```
 
-*(Скриншот 2: Вывод команды crontab -e)*<img width="640" height="527" alt="image" src="https://github.com/user-attachments/assets/6ff71f67-ae57-4191-8160-454fc5318b24" />
+*(Скриншот 2: Вывод команды crontab -e)*<img width="640" height="527" alt="gg" src="https://github.com/user-attachments/assets/885f3cbc-857d-4ede-aaac-a62a7d4abcdc" />
+
 
 
 
