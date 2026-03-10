@@ -42,7 +42,8 @@ exit 0
 ```
 
 *(Скриншот 1: Содержимое скрипта send_request.sh)*
-<img width="1373" height="110" alt="image" src="https://github.com/user-attachments/assets/91b53e53-dd3f-40cd-b10f-4cac862333fa" />
+<img width="1017" height="85" alt="image" src="https://github.com/user-attachments/assets/ced40cfa-c505-494a-b3cf-84948186a7b2" />
+
 
 
 
@@ -69,7 +70,8 @@ exit 0
  └───────────────────────────── Минута (0-59) → каждые 5 минут
 ```
 
-*(Скриншот 2: Вывод команды crontab -e)*<img width="640" height="527" alt="gg" src="https://github.com/user-attachments/assets/885f3cbc-857d-4ede-aaac-a62a7d4abcdc" />
+*(Скриншот 2: Вывод команды crontab -e)*<img width="640" height="527" alt="ntrcnniz" src="https://github.com/user-attachments/assets/0c1a14b4-c5fd-4a63-85eb-863d78b6b305" />
+
 
 
 
